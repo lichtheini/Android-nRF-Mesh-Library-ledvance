@@ -126,7 +126,7 @@ public class BottomSheetLevelDialogFragment extends BottomSheetDialogFragment {
                 LEDVANCE BLE Mesh uses straigt 0 .. 100 level as value
                 final int genericLevel = ((level * 65535) / 100) - 32768; 
                 */
-                final int genericLevel = ((level * 1);
+                final int genericLevel = (level * 1);
                 ((BottomSheetLevelListener) requireActivity()).toggleLevel(mKeyIndex, genericLevel, mTransitionSteps, mTransitionStepResolution, delay);
             }
         });
