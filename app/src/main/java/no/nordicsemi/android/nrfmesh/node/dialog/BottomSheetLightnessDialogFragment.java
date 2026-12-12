@@ -27,8 +27,7 @@ public class BottomSheetLightnessDialogFragment extends BottomSheetDialogFragmen
     private int mTransitionSteps;
 
 public interface BottomSheetLightnessListener {
-    void setLightness(final int keyIndex, final int lightness,
-                      final int transitionSteps, final int transitionStepResolution);
+    void setLightness(final int keyIndex, final int lightness, final int mTransitionSteps, final int mTransitionStepResolution, final int progress));
 }
 
 
@@ -145,7 +144,7 @@ public interface BottomSheetLightnessListener {
                 */
                 final int genericLevel = (level * 1);
                 final int lightness = Math.round(level / 100f * 65535f);
-                ((BottomSheetLightnessListener) requireActivity()).toggleLevel(mKeyIndex, lightness, mTransitionSteps, mTransitionStepResolution, delay);
+                ((BottomSheetLightnessListener) requireActivity()).setLightness(mKeyIndex, lightness, mTransitionSteps, mTransitionStepResolution, delay);
             }
         });
         return binding.getRoot();
