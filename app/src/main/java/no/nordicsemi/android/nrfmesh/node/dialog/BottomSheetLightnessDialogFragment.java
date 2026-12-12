@@ -141,9 +141,11 @@ public interface BottomSheetLightnessListener {
                 /**
                 LEDVANCE BLE Mesh uses straigt 0 .. 100 level as value
                 final int genericLevel = ((level * 65535) / 100) - 32768; 
-                */
-                final int genericLevel = (level * 1);
                 final int lightness = Math.round(level / 100f * 65535f);
+                final int genericLevel = (level * 1);
+                */
+                final int lightness = (level * 1);
+                
                 ((BottomSheetLightnessListener) requireActivity()).setLightness(mKeyIndex, lightness, mTransitionSteps, mTransitionStepResolution, delay);
             }
         });
