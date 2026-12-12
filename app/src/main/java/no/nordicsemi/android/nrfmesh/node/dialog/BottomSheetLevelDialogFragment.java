@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.TextView;
+import android.content.res.ColorStateList;
 
 import com.google.android.material.bottomsheet.BottomSheetDialogFragment;
 import com.google.android.material.slider.Slider;
@@ -65,6 +66,16 @@ public class BottomSheetLevelDialogFragment extends BottomSheetDialogFragment {
         levelSlider.setValueTo(100);
         levelSlider.setValue(0);
 
+        // Temporary debug colors
+        level.setBackgroundColor(android.graphics.Color.MAGENTA);
+        level.setTextColor(android.graphics.Color.BLACK);
+
+         levelSlider.setThumbTintList(ColorStateList.valueOf(android.graphics.Color.YELLOW));
+         levelSlider.setTrackActiveTintList(ColorStateList.valueOf(android.graphics.Color.CYAN));
+         levelSlider.setTrackInactiveTintList(ColorStateList.valueOf(android.graphics.Color.WHITE));
+         levelSlider.setHaloTintList(ColorStateList.valueOf(android.graphics.Color.YELLOW));
+
+        
         transitionTimeSlider.addOnChangeListener(new Slider.OnChangeListener() {
             int lastValue = 0;
             double res = 0.0;
