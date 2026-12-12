@@ -72,7 +72,7 @@ public interface BottomSheetLightnessListener {
         levelSlider.setValue(0);
 
         // Temporary debug colors
-        level.setBackgroundColor(android.graphics.Color.MAGENTA);
+        level.setBackgroundColor(android.graphics.Color.GREEN);
         level.setTextColor(android.graphics.Color.BLACK);
 
          levelSlider.setThumbTintList(ColorStateList.valueOf(android.graphics.Color.YELLOW));
