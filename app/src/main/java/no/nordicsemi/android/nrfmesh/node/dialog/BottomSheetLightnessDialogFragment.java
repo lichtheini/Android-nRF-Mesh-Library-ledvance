@@ -31,8 +31,8 @@ public interface BottomSheetLightnessListener {
 }
 
 
-    public static BottomSheetLevelDialogFragment getInstance(final int appKeyIndex) {
-        final BottomSheetLevelDialogFragment fragment = new BottomSheetLevelDialogFragment();
+    public static BottomSheetLightnessDialogFragment getInstance(final int appKeyIndex) {
+        final BottomSheetLightnessDialogFragment fragment = new BottomSheetLightnessDialogFragment();
         final Bundle args = new Bundle();
         args.putInt(KEY_INDEX, appKeyIndex);
         fragment.setArguments(args);
