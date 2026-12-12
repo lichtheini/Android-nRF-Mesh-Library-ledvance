@@ -49,6 +49,8 @@ import no.nordicsemi.android.mesh.models.VendorModel;
 import no.nordicsemi.android.mesh.transport.Element;
 import no.nordicsemi.android.mesh.transport.GenericLevelSetUnacknowledged;
 import no.nordicsemi.android.mesh.transport.GenericOnOffSetUnacknowledged;
+import no.nordicsemi.android.mesh.transport.LightLightnessSetUnacknowledged;
+import no.nordicsemi.android.mesh.transport.LightLightnessSet;
 import no.nordicsemi.android.mesh.transport.MeshMessage;
 import no.nordicsemi.android.mesh.transport.MeshModel;
 import no.nordicsemi.android.mesh.transport.ProvisionedMeshNode;
