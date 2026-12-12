@@ -82,6 +82,8 @@ public class GroupControlsActivity extends AppCompatActivity implements
     private static final String VENDOR_FRAGMENT = "VENDOR_FRAGMENT";
     private static final String DETAILS_FRAGMENT = "DETAILS_FRAGMENT";
 
+    private static final int LIGHT_LIGHTNESS_SERVER = 0x1300;
+
     private ActivityConfigGroupsBinding binding;
     private GroupControlsViewModel mViewModel;
     private SubGroupAdapter groupAdapter;
@@ -215,7 +217,7 @@ public class GroupControlsActivity extends AppCompatActivity implements
                     final BottomSheetLevelDialogFragment levelFragment = BottomSheetLevelDialogFragment.getInstance(appKeyIndex);
                     levelFragment.show(getSupportFragmentManager(), LEVEL_FRAGMENT);
                     break;
-                case SigModelParser.LIGHT_LIGHTNESS_SERVER:
+                case LIGHT_LIGHTNESS_SERVER:
                     final BottomSheetLightnessDialogFragment lightnessFragment = BottomSheetLightnessDialogFragment.getInstance(appKeyIndex);
                     lightnessFragment.show(getSupportFragmentManager(), LIGHTNESS_FRAGMENT);
                     break;
