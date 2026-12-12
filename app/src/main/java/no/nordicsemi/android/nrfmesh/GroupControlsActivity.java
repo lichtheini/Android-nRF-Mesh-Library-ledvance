@@ -62,6 +62,7 @@ import no.nordicsemi.android.nrfmesh.databinding.ActivityConfigGroupsBinding;
 import no.nordicsemi.android.nrfmesh.dialog.DialogFragmentError;
 import no.nordicsemi.android.nrfmesh.node.dialog.BottomSheetDetailsDialogFragment;
 import no.nordicsemi.android.nrfmesh.node.dialog.BottomSheetLevelDialogFragment;
+import no.nordicsemi.android.nrfmesh.node.dialog.BottomSheetLightnessDialogFragment;
 import no.nordicsemi.android.nrfmesh.node.dialog.BottomSheetOnOffDialogFragment;
 import no.nordicsemi.android.nrfmesh.node.dialog.BottomSheetVendorDialogFragment;
 import no.nordicsemi.android.nrfmesh.viewmodels.GroupControlsViewModel;
@@ -77,7 +78,7 @@ public class GroupControlsActivity extends AppCompatActivity implements
 
     private static final String ON_OFF_FRAGMENT = "ON_OFF_FRAGMENT";
     private static final String LEVEL_FRAGMENT = "LEVEL_FRAGMENT";
-    private static final String LIGHTNESS_FRAGMENT = "LIGHTNESS_FRAGMENT_FRAGMENT";
+    private static final String LIGHTNESS_FRAGMENT = "LIGHTNESS_FRAGMENT";
     private static final String VENDOR_FRAGMENT = "VENDOR_FRAGMENT";
     private static final String DETAILS_FRAGMENT = "DETAILS_FRAGMENT";
 
