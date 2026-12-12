@@ -27,7 +27,7 @@ public class BottomSheetLightnessDialogFragment extends BottomSheetDialogFragmen
     private int mTransitionSteps;
 
 public interface BottomSheetLightnessListener {
-    void setLightness(final int keyIndex, final int lightness, final int mTransitionSteps, final int mTransitionStepResolution, final int progress));
+    void setLightness(final int keyIndex, final int lightness, final int mTransitionSteps, final int mTransitionStepResolution, final int progress);
 }
 
 
