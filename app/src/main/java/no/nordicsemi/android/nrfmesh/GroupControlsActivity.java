@@ -281,6 +281,27 @@ public class GroupControlsActivity extends AppCompatActivity implements
         }
     }
 
+    @Override
+    public void setLightness(final int keyIndex, final int level, final int transitionSteps, final int transitionStepResolution, final int delay) {
+        if (!isConnected()) {
+            return;
+        }
+        return;
+        /*
+        final Group group = mViewModel.getSelectedGroup().getValue();
+        if (group == null)
+            return;
+
+        final MeshNetwork network = mViewModel.getNetworkLiveData().getMeshNetwork();
+        if (network != null) {
+            final ApplicationKey applicationKey = mViewModel.getNetworkLiveData().getMeshNetwork().getAppKey(keyIndex);
+            final int tid = new Random().nextInt();
+            final MeshMessage meshMessage = new GenericLevelSetUnacknowledged(applicationKey, transitionSteps, transitionStepResolution, delay, level, tid);
+            sendMessage(group.getAddress(), meshMessage);
+        }
+        */
+    }
+
     private void editGroup() {
         final Group group = mViewModel.getSelectedGroup().getValue();
         final MeshNetwork meshNetwork = mViewModel.getNetworkLiveData().getMeshNetwork();
