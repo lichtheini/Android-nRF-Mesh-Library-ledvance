@@ -71,11 +71,13 @@ public class GroupControlsActivity extends AppCompatActivity implements
         SubGroupAdapter.OnItemClickListener,
         BottomSheetOnOffDialogFragment.BottomSheetOnOffListener,
         BottomSheetLevelDialogFragment.BottomSheetLevelListener,
+        BottomSheetLightnessDialogFragment.BottomSheetLightnessListener,
         BottomSheetVendorDialogFragment.BottomSheetVendorModelControlsListener,
         BottomSheetDetailsDialogFragment.BottomSheetDetailsListener {
 
     private static final String ON_OFF_FRAGMENT = "ON_OFF_FRAGMENT";
     private static final String LEVEL_FRAGMENT = "LEVEL_FRAGMENT";
+    private static final String LIGHTNESS_FRAGMENT = "LIGHTNESS_FRAGMENT_FRAGMENT";
     private static final String VENDOR_FRAGMENT = "VENDOR_FRAGMENT";
     private static final String DETAILS_FRAGMENT = "DETAILS_FRAGMENT";
 
@@ -211,6 +213,10 @@ public class GroupControlsActivity extends AppCompatActivity implements
                 case SigModelParser.GENERIC_LEVEL_SERVER:
                     final BottomSheetLevelDialogFragment levelFragment = BottomSheetLevelDialogFragment.getInstance(appKeyIndex);
                     levelFragment.show(getSupportFragmentManager(), LEVEL_FRAGMENT);
+                    break;
+                case SigModelParser.LIGHT_LIGHTNESS_SERVER:
+                    final BottomSheetLightnessDialogFragment lightnessFragment = BottomSheetLightnessDialogFragment.getInstance(appKeyIndex);
+                    lightnessFragment.show(getSupportFragmentManager(), LIGHTNESS_FRAGMENT);
                     break;
             }
         }
