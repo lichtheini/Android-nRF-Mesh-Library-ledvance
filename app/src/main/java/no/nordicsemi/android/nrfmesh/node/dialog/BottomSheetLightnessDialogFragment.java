@@ -20,7 +20,7 @@ import no.nordicsemi.android.mesh.utils.MeshParserUtils;
 import no.nordicsemi.android.nrfmesh.R;
 import no.nordicsemi.android.nrfmesh.databinding.LayoutGenericLevelBottomSheetBinding;
 
-public class BottomSheetLevelDialogFragment extends BottomSheetDialogFragment {
+public class BottomSheetLightnessDialogFragment.java extends BottomSheetDialogFragment {
     private static final String KEY_INDEX = "KEY_INDEX";
     private int mKeyIndex;
     private int mTransitionStepResolution;
